@@ -1,0 +1,12 @@
+
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+pandas
+numpy
+scikit-learn
+psycopg2-binary
+python-dotenv
+matplotlib
+seaborn
+openpyxl
