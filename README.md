@@ -52,3 +52,4 @@ Modelo Random Forest para predicción de riesgo médico.
 - Dashboard HTML
 - SQL inicial
 - Documentación técnica
+# healthcare-etl-platform
